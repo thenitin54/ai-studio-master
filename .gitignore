@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Builds & outputs
+dist/
+build/
+out/
+*.mp4
+*.mkv
+*.mov
+*.webm
+
+# Python
+__pycache__/
+*.py[cod]
+*.venv/
+.venv/
+venv/
+*.egg-info/
+
+# Models & large checkpoints
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+outputs/
+unsloth_compiled_cache/
+
+# Env & OS
+.env
+.env.local
+.env.*.local
+.DS_Store
+Thumbs.db
+
+# Editor & logs
+.vscode/
+.idea/
+*.log
+npm-debug.log*
+.vercel/

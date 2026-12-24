@@ -1,0 +1,27 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "language": "en",
+  "text": "Welcome to AI Studio Master. Build cinema grade motion graphics, animated websites, and custom AI models for zero rupees.",
+  "durationMs": 8600,
+  "words": [
+    { "word": "Welcome", "startMs": 100, "endMs": 520 },
+    { "word": "to", "startMs": 520, "endMs": 660 },
+    { "word": "AI", "startMs": 660, "endMs": 960 },
+    { "word": "Studio", "startMs": 960, "endMs": 1380 },
+    { "word": "Master.", "startMs": 1380, "endMs": 1950 },
+    { "word": "Build", "startMs": 2250, "endMs": 2580 },
+    { "word": "cinema", "startMs": 2580, "endMs": 3020 },
+    { "word": "grade", "startMs": 3020, "endMs": 3380 },
+    { "word": "motion", "startMs": 3380, "endMs": 3820 },
+    { "word": "graphics,", "startMs": 3820, "endMs": 4420 },
+    { "word": "animated", "startMs": 4620, "endMs": 5140 },
+    { "word": "websites,", "startMs": 5140, "endMs": 5760 },
+    { "word": "and", "startMs": 5920, "endMs": 6120 },
+    { "word": "custom", "startMs": 6120, "endMs": 6560 },
+    { "word": "AI", "startMs": 6560, "endMs": 6880 },
+    { "word": "models", "startMs": 6880, "endMs": 7340 },
+    { "word": "for", "startMs": 7340, "endMs": 7560 },
+    { "word": "zero", "startMs": 7560, "endMs": 7980 },
+    { "word": "rupees.", "startMs": 7980, "endMs": 8520 }
+  ]
+}

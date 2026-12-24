@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --surface-glass: rgba(13, 18, 26, 0.62);
+    --surface-border: rgba(255, 255, 255, 0.11);
+    --accent-cyan: #38bdf8;
+    --accent-emerald: #34d399;
+  }
+
+  html {
+    background-color: #06080c;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-image:
+      radial-gradient(980px 540px at 14% -4%, rgba(14, 116, 144, 0.16), transparent 60%),
+      radial-gradient(840px 480px at 88% 12%, rgba(16, 185, 129, 0.1), transparent 58%);
+  }
+
+  /* Respect user motion preferences case by case without globally zeroing durations */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.studio-heading {
+  font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  font-size: clamp(2.15rem, 1.35rem + 3.4vw, 4.9rem);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+}
+
+.section-heading {
+  font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  font-size: clamp(1.75rem, 1.25rem + 1.9vw, 3rem);
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}

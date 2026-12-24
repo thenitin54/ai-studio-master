@@ -1,0 +1,32 @@
+{
+  "name": "ai-studio-motion-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "100% free Remotion + React + TypeScript + Tailwind CSS 1080p30 motion graphics studio",
+  "scripts": {
+    "dev": "remotion studio",
+    "studio": "remotion studio",
+    "typecheck": "tsc --noEmit",
+    "build": "remotion bundle src/index.ts",
+    "render:cpu": "remotion render src/index.ts MotionShowcase out/motion_showcase.mp4 --codec=h264",
+    "render:frames": "remotion render src/index.ts MotionShowcase out/frames --sequence --image-format=png",
+    "voiceover:en": "python3 scripts/generate_voiceover.py --lang en",
+    "voiceover:hi": "python3 scripts/generate_voiceover.py --lang hi"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.280",
+    "@remotion/media-utils": "^4.0.280",
+    "@remotion/tailwind": "^4.0.280",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.280"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.3"
+  }
+}

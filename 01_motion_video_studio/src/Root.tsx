@@ -3,12 +3,14 @@ import { Composition, staticFile } from 'remotion';
 import { MotionShowcase } from './Composition';
 import { KamalYojanaVideo } from './KamalYojanaVideo';
 import { KamalYojanaVertical } from './KamalYojanaVertical';
+import { AiFutureReel } from './AiFutureReel';
 import defaultCaptions from '../public/captions.json';
 import type { CaptionsDocument, MotionShowcaseProps } from './types';
 
 const FPS = 30;
 const OUTRO_TAIL_MS = 1200;
 const KAMAL_DURATION_FRAMES = 900; // Exact 30.00 seconds @ 30fps
+const AI_REEL_DURATION_FRAMES = 1050; // Exact 35.00 seconds @ 30fps (33.74s speech.mp3 + outro)
 
 const defaultProps: MotionShowcaseProps = {
   badge: 'ZERO-COST PIPELINE',
@@ -63,6 +65,15 @@ async function detectAudioTrack(): Promise<string | null> {
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="AiFutureReel9x16"
+        component={AiFutureReel}
+        durationInFrames={AI_REEL_DURATION_FRAMES}
+        fps={FPS}
+        width={1080}
+        height={1920}
+      />
+
       <Composition
         id="KamalYojana30s"
         component={KamalYojanaVideo as unknown as React.FC<Record<string, unknown>>}

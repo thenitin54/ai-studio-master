@@ -46,3 +46,9 @@ ai-studio-master/
 ├── 02_animated_web_studio/   # Vite + React + TS + Tailwind + Framer Motion + GSAP + Three.js + Vercel config
 └── 03_custom_ai_model/       # JSONL dataset + validator + Unsloth QLoRA Colab/Kaggle notebook + free FastAPI tunnel
 ```
+
+## 5. Motion Video Direction & Delivery Standards
+
+- **Contextual Photo Badges & Visuals**: Every video must pair kinetic typography and motion graphics with small, topic-matched real/photorealistic photos inside circular frames (`rounded-full`), rounded glass boxes, animated PIP chips, subtle Ken Burns zoom, spring pop-ins, and active glow rings synced directly to voiceover beats (`captions.json`) so viewers stay engaged every 2.5–4 seconds.
+- **No Text-Only Slides**: Match each spoken topic/phrase with a relevant visual photo (`public/images/`) and crisp Devanagari/English typography (`Noto Sans Devanagari` with generous line height for Hindi).
+- **Auto-Save to Google Drive**: Upload every finished `.mp4` directly to `AI_Studio/01_Videos/outputs/` in Google Drive (private to the owner unless asked otherwise) and share the direct Drive link.

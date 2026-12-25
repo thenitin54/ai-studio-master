@@ -51,4 +51,5 @@ ai-studio-master/
 
 - **Contextual Photo Badges & Visuals**: Every video must pair kinetic typography and motion graphics with small, topic-matched real/photorealistic photos inside circular frames (`rounded-full`), rounded glass boxes, animated PIP chips, subtle Ken Burns zoom, spring pop-ins, and active glow rings synced directly to voiceover beats (`captions.json`) so viewers stay engaged every 2.5–4 seconds.
 - **No Text-Only Slides**: Match each spoken topic/phrase with a relevant visual photo (`public/images/`) and crisp Devanagari/English typography (`Noto Sans Devanagari` with generous line height for Hindi).
+- **Audio Design (Voiceover + SFX + Ambient Bed)**: Layer every narration (`edge-tts`) with frame-accurate animation SFX (`scripts/generate_sfx.py`: `sfx_whoosh.wav`, `sfx_pop.wav`, `sfx_chime.wav`, `sfx_tick.wav`, `sfx_alert.wav`) and a subtle warm ambient background bed (`bg_bed.mp3`, ~`volume=0.18`) ducked cleanly under speech.
 - **Auto-Save to Google Drive**: Upload every finished `.mp4` directly to `AI_Studio/01_Videos/outputs/` in Google Drive (private to the owner unless asked otherwise) and share the direct Drive link.

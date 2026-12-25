@@ -1,27 +1,363 @@
 {
-  "voice": "en-US-AndrewNeural",
-  "language": "en",
-  "text": "Welcome to AI Studio Master. Build cinema grade motion graphics, animated websites, and custom AI models for zero rupees.",
-  "durationMs": 8600,
+  "voice": "hi-IN-MadhurNeural",
+  "language": "hi",
+  "text": "यूपी की सीएम कमल योजना में पात्र महिलाओं को कुल बीस हजार रुपये का अनुदान मिलता है। पहली किस्त दस हजार, बाईस दिसंबर दो हजार छब्बीस को जारी हुई। दूसरी किस्त के दस हजार, काम चुनने, फ्री ट्रेनिंग और जिला जांच के बाद मिलेंगे। यह पैसा सीधे डी बी टी से आधार लिंक बैंक खाते में आएगा। आवेदन व स्टेटस केवल सीएम कमल डॉट यूपी डॉट जीओवी डॉट इन पर देखें।",
+  "durationMs": 27170,
   "words": [
-    { "word": "Welcome", "startMs": 100, "endMs": 520 },
-    { "word": "to", "startMs": 520, "endMs": 660 },
-    { "word": "AI", "startMs": 660, "endMs": 960 },
-    { "word": "Studio", "startMs": 960, "endMs": 1380 },
-    { "word": "Master.", "startMs": 1380, "endMs": 1950 },
-    { "word": "Build", "startMs": 2250, "endMs": 2580 },
-    { "word": "cinema", "startMs": 2580, "endMs": 3020 },
-    { "word": "grade", "startMs": 3020, "endMs": 3380 },
-    { "word": "motion", "startMs": 3380, "endMs": 3820 },
-    { "word": "graphics,", "startMs": 3820, "endMs": 4420 },
-    { "word": "animated", "startMs": 4620, "endMs": 5140 },
-    { "word": "websites,", "startMs": 5140, "endMs": 5760 },
-    { "word": "and", "startMs": 5920, "endMs": 6120 },
-    { "word": "custom", "startMs": 6120, "endMs": 6560 },
-    { "word": "AI", "startMs": 6560, "endMs": 6880 },
-    { "word": "models", "startMs": 6880, "endMs": 7340 },
-    { "word": "for", "startMs": 7340, "endMs": 7560 },
-    { "word": "zero", "startMs": 7560, "endMs": 7980 },
-    { "word": "rupees.", "startMs": 7980, "endMs": 8520 }
+    {
+      "word": "यूपी",
+      "startMs": 95,
+      "endMs": 441
+    },
+    {
+      "word": "की",
+      "startMs": 463,
+      "endMs": 630
+    },
+    {
+      "word": "सीएम",
+      "startMs": 630,
+      "endMs": 988
+    },
+    {
+      "word": "कमल",
+      "startMs": 1010,
+      "endMs": 1311
+    },
+    {
+      "word": "योजना",
+      "startMs": 1311,
+      "endMs": 1746
+    },
+    {
+      "word": "में",
+      "startMs": 1746,
+      "endMs": 1925
+    },
+    {
+      "word": "पात्र",
+      "startMs": 1958,
+      "endMs": 2360
+    },
+    {
+      "word": "महिलाओं",
+      "startMs": 2360,
+      "endMs": 2885
+    },
+    {
+      "word": "को",
+      "startMs": 2885,
+      "endMs": 3063
+    },
+    {
+      "word": "कुल",
+      "startMs": 3063,
+      "endMs": 3275
+    },
+    {
+      "word": "बीस",
+      "startMs": 3298,
+      "endMs": 3599
+    },
+    {
+      "word": "हजार",
+      "startMs": 3599,
+      "endMs": 3934
+    },
+    {
+      "word": "रुपये",
+      "startMs": 3934,
+      "endMs": 4235
+    },
+    {
+      "word": "का",
+      "startMs": 4235,
+      "endMs": 4403
+    },
+    {
+      "word": "अनुदान",
+      "startMs": 4425,
+      "endMs": 4838
+    },
+    {
+      "word": "मिलता",
+      "startMs": 4860,
+      "endMs": 5229
+    },
+    {
+      "word": "है",
+      "startMs": 5229,
+      "endMs": 5496
+    },
+    {
+      "word": "पहली",
+      "startMs": 6652,
+      "endMs": 6908
+    },
+    {
+      "word": "किस्त",
+      "startMs": 6931,
+      "endMs": 7221
+    },
+    {
+      "word": "दस",
+      "startMs": 7254,
+      "endMs": 7522
+    },
+    {
+      "word": "हजार",
+      "startMs": 7522,
+      "endMs": 7891
+    },
+    {
+      "word": "बाईस",
+      "startMs": 8013,
+      "endMs": 8426
+    },
+    {
+      "word": "दिसंबर",
+      "startMs": 8426,
+      "endMs": 8906
+    },
+    {
+      "word": "दो",
+      "startMs": 8906,
+      "endMs": 9129
+    },
+    {
+      "word": "हजार",
+      "startMs": 9129,
+      "endMs": 9475
+    },
+    {
+      "word": "छब्बीस",
+      "startMs": 9475,
+      "endMs": 10033
+    },
+    {
+      "word": "को",
+      "startMs": 10067,
+      "endMs": 10167
+    },
+    {
+      "word": "जारी",
+      "startMs": 10167,
+      "endMs": 10502
+    },
+    {
+      "word": "हुई",
+      "startMs": 10502,
+      "endMs": 10804
+    },
+    {
+      "word": "दूसरी",
+      "startMs": 11685,
+      "endMs": 12109
+    },
+    {
+      "word": "किस्त",
+      "startMs": 12109,
+      "endMs": 12377
+    },
+    {
+      "word": "के",
+      "startMs": 12400,
+      "endMs": 12522
+    },
+    {
+      "word": "दस",
+      "startMs": 12522,
+      "endMs": 12790
+    },
+    {
+      "word": "हजार",
+      "startMs": 12790,
+      "endMs": 13158
+    },
+    {
+      "word": "काम",
+      "startMs": 13315,
+      "endMs": 13560
+    },
+    {
+      "word": "चुनने",
+      "startMs": 13571,
+      "endMs": 13962
+    },
+    {
+      "word": "फ्री",
+      "startMs": 14074,
+      "endMs": 14330
+    },
+    {
+      "word": "ट्रेनिंग",
+      "startMs": 14330,
+      "endMs": 14788
+    },
+    {
+      "word": "और",
+      "startMs": 14821,
+      "endMs": 15022
+    },
+    {
+      "word": "जिला",
+      "startMs": 15022,
+      "endMs": 15335
+    },
+    {
+      "word": "जांच",
+      "startMs": 15335,
+      "endMs": 15647
+    },
+    {
+      "word": "के",
+      "startMs": 15658,
+      "endMs": 15815
+    },
+    {
+      "word": "बाद",
+      "startMs": 15815,
+      "endMs": 16071
+    },
+    {
+      "word": "मिलेंगे",
+      "startMs": 16071,
+      "endMs": 16585
+    },
+    {
+      "word": "यह",
+      "startMs": 17511,
+      "endMs": 17746
+    },
+    {
+      "word": "पैसा",
+      "startMs": 17746,
+      "endMs": 18170
+    },
+    {
+      "word": "सीधे",
+      "startMs": 18170,
+      "endMs": 18538
+    },
+    {
+      "word": "डी",
+      "startMs": 18549,
+      "endMs": 18683
+    },
+    {
+      "word": "बी",
+      "startMs": 18705,
+      "endMs": 18839
+    },
+    {
+      "word": "टी",
+      "startMs": 18895,
+      "endMs": 18975
+    },
+    {
+      "word": "से",
+      "startMs": 19007,
+      "endMs": 19196
+    },
+    {
+      "word": "आधार",
+      "startMs": 19275,
+      "endMs": 19676
+    },
+    {
+      "word": "लिंक",
+      "startMs": 19676,
+      "endMs": 19922
+    },
+    {
+      "word": "बैंक",
+      "startMs": 19922,
+      "endMs": 20246
+    },
+    {
+      "word": "खाते",
+      "startMs": 20268,
+      "endMs": 20647
+    },
+    {
+      "word": "में",
+      "startMs": 20647,
+      "endMs": 20770
+    },
+    {
+      "word": "आएगा",
+      "startMs": 20792,
+      "endMs": 21194
+    },
+    {
+      "word": "आवेदन",
+      "startMs": 22121,
+      "endMs": 22612
+    },
+    {
+      "word": "व",
+      "startMs": 22634,
+      "endMs": 22790
+    },
+    {
+      "word": "स्टेटस",
+      "startMs": 22790,
+      "endMs": 23248
+    },
+    {
+      "word": "केवल",
+      "startMs": 23248,
+      "endMs": 23571
+    },
+    {
+      "word": "सीएम",
+      "startMs": 23571,
+      "endMs": 23873
+    },
+    {
+      "word": "कमल",
+      "startMs": 23906,
+      "endMs": 24196
+    },
+    {
+      "word": "डॉट",
+      "startMs": 24196,
+      "endMs": 24498
+    },
+    {
+      "word": "यूपी",
+      "startMs": 24520,
+      "endMs": 24833
+    },
+    {
+      "word": "डॉट",
+      "startMs": 24866,
+      "endMs": 25179
+    },
+    {
+      "word": "जीओवी",
+      "startMs": 25212,
+      "endMs": 25658
+    },
+    {
+      "word": "डॉट",
+      "startMs": 25670,
+      "endMs": 25993
+    },
+    {
+      "word": "इन",
+      "startMs": 26060,
+      "endMs": 26140
+    },
+    {
+      "word": "पर",
+      "startMs": 26172,
+      "endMs": 26362
+    },
+    {
+      "word": "देखें",
+      "startMs": 26362,
+      "endMs": 26920
+    }
   ]
 }

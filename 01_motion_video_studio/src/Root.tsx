@@ -1,11 +1,14 @@
 import React from 'react';
 import { Composition, staticFile } from 'remotion';
 import { MotionShowcase } from './Composition';
+import { KamalYojanaVideo } from './KamalYojanaVideo';
+import { KamalYojanaVertical } from './KamalYojanaVertical';
 import defaultCaptions from '../public/captions.json';
 import type { CaptionsDocument, MotionShowcaseProps } from './types';
 
 const FPS = 30;
 const OUTRO_TAIL_MS = 1200;
+const KAMAL_DURATION_FRAMES = 900; // Exact 30.00 seconds @ 30fps
 
 const defaultProps: MotionShowcaseProps = {
   badge: 'ZERO-COST PIPELINE',
@@ -59,28 +62,80 @@ async function detectAudioTrack(): Promise<string | null> {
 
 export const RemotionRoot: React.FC = () => {
   return (
-    <Composition<any, MotionShowcaseProps>
-      id="MotionShowcase"
-      component={MotionShowcase}
-      durationInFrames={Math.ceil(((defaultCaptions.durationMs + OUTRO_TAIL_MS) / 1000) * FPS)}
-      fps={FPS}
-      width={1920}
-      height={1080}
-      defaultProps={defaultProps}
-      calculateMetadata={async ({ props }) => {
-        const captions = await loadCaptionsOrDefault();
-        const audioSrc = await detectAudioTrack();
-        const totalMs = Math.max(captions.durationMs, 4000) + OUTRO_TAIL_MS;
+    <>
+      <Composition
+        id="KamalYojana30s"
+        component={KamalYojanaVideo as unknown as React.FC<Record<string, unknown>>}
+        durationInFrames={KAMAL_DURATION_FRAMES}
+        fps={FPS}
+        width={1920}
+        height={1080}
+        defaultProps={{
+          captions: defaultCaptions as CaptionsDocument,
+          audioSrc: 'voiceover.mp3',
+        }}
+        calculateMetadata={async ({ props }) => {
+          const captions = await loadCaptionsOrDefault();
+          const audioSrc = await detectAudioTrack();
+          return {
+            durationInFrames: KAMAL_DURATION_FRAMES,
+            props: {
+              ...props,
+              captions,
+              audioSrc,
+            },
+          };
+        }}
+      />
 
-        return {
-          durationInFrames: Math.ceil((totalMs / 1000) * FPS),
-          props: {
-            ...props,
-            captions,
-            audioSrc,
-          },
-        };
-      }}
-    />
+      <Composition
+        id="KamalYojanaShorts9x16"
+        component={KamalYojanaVertical as unknown as React.FC<Record<string, unknown>>}
+        durationInFrames={KAMAL_DURATION_FRAMES}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          captions: defaultCaptions as CaptionsDocument,
+          audioSrc: 'voiceover.mp3',
+        }}
+        calculateMetadata={async ({ props }) => {
+          const captions = await loadCaptionsOrDefault();
+          const audioSrc = await detectAudioTrack();
+          return {
+            durationInFrames: KAMAL_DURATION_FRAMES,
+            props: {
+              ...props,
+              captions,
+              audioSrc,
+            },
+          };
+        }}
+      />
+
+      <Composition
+        id="MotionShowcase"
+        component={MotionShowcase as unknown as React.FC<Record<string, unknown>>}
+        durationInFrames={Math.ceil(((defaultCaptions.durationMs + OUTRO_TAIL_MS) / 1000) * FPS)}
+        fps={FPS}
+        width={1920}
+        height={1080}
+        defaultProps={defaultProps as unknown as Record<string, unknown>}
+        calculateMetadata={async ({ props }) => {
+          const captions = await loadCaptionsOrDefault();
+          const audioSrc = await detectAudioTrack();
+          const totalMs = Math.max(captions.durationMs, 4000) + OUTRO_TAIL_MS;
+
+          return {
+            durationInFrames: Math.ceil((totalMs / 1000) * FPS),
+            props: {
+              ...props,
+              captions,
+              audioSrc,
+            },
+          };
+        }}
+      />
+    </>
   );
 };
